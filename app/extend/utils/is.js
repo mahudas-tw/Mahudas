@@ -1,11 +1,12 @@
 /**
+ * 型別與格式判斷工具（app.utils.is）
  * 參考 is-type-of
  * https://www.npmjs.com/package/is-type-of
  * 整合
  */
 const stream = require('stream');
 const { Buffer } = require('node:buffer');
-const extend = require('extend2');
+const { extend } = require('extend2');
 
 const { toString: functionToString } = Function.prototype;
 const fnBody = (functionString) => functionToString.call(functionString).replace(/^[^{]*{\s*/, '').replace(/\s*}[^}]*$/, '');

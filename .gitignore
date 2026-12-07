@@ -9,3 +9,6 @@ Thumbs.db
 
 log
 logs
+
+# security scan reports
+trivy-fs-report.html
